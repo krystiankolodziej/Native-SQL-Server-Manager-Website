@@ -67,6 +67,94 @@
     Every release, and what actually changed in it. Updates are included in the purchase price.
   </p>
 
+  <h2>1.4.1</h2>
+
+  <h3>Reveal the tab’s database in the tree</h3>
+  <p>
+    <em>Reveal Database in Objects Explorer</em>, in the editor’s context menu and in the Navigate
+    menu, selects the database the current tab runs on. The node is selected without being
+    expanded, so nothing is loaded from the server.
+  </p>
+
+  <h3>Fixes</h3>
+  <ul>
+    <li><em>Find Object in Objects Explorer</em> and ⌘-click look in the tab’s own database and connection first. Before, they took the first object with a matching name from any database in the tree.</li>
+    <li>Snippets has its own toolbar button.</li>
+  </ul>
+
+  <h2>1.4.0</h2>
+
+  <h3>Snippets panel</h3>
+  <p>
+    A floating panel lists the built-in snippets and your own. Select one to read it before you use
+    it, then insert it at the cursor or drag it to the place in the editor where it should go. Your
+    own snippets are saved to a file and show up in autocompletion in every editor.
+  </p>
+  <p>
+    Placeholders inside a snippet are drawn as pills you tab through. Their colours are part of the
+    theme and can be changed in Preferences ▸ Fonts &amp; Colors.
+  </p>
+
+  <h2>1.3.2</h2>
+
+  <h3>Fixes</h3>
+  <ul>
+    <li>The connection history has a filter field. It matches the server, database and login columns; several words must all match.</li>
+    <li>Saved passwords moved to the data protection keychain. macOS used to ask for permission again, once per saved connection, after each app update. Existing passwords are migrated the first time they are read.</li>
+    <li>The status line in the connection window keeps its height, so the window does not jump while connecting.</li>
+  </ul>
+
+  <h2>1.3.1</h2>
+
+  <h3>Table designer</h3>
+  <p>
+    <em>New Table…</em> and <em>Design</em> in the tree’s context menu open a designer window with
+    tabs for columns, the primary key, indexes, foreign keys, check constraints and advanced
+    options. Nothing is sent to the server while you edit. <em>Review Changes</em> shows the T-SQL
+    the designer is going to run. Apply it there, or use <em>Generate Script</em> to open it in a
+    new editor tab.
+  </p>
+  <p>
+    Where SQL Server allows it the designer uses ALTER statements. When a change needs the table to
+    be rebuilt, it says so before you apply. It refuses to rebuild tables it cannot rebuild safely,
+    such as partitioned tables and tables with change tracking or CDC.
+  </p>
+
+  <h3>Recently closed tabs</h3>
+  <p>
+    Closing a tab no longer deletes its script. The last 20 closed tabs can be reopened with ⇧⌘T,
+    from Navigate ▸ Recently Closed, or from the menu under the “+” button. A reopened tab comes
+    back with its text, title, colour and server.
+  </p>
+
+  <h3>Fixes</h3>
+  <ul>
+    <li>Row counts in the tree update after expanding or refreshing a database without reloading the whole tree.</li>
+    <li>A collation name after COLLATE, such as Latin1_General_BIN2, is no longer underlined as an error.</li>
+  </ul>
+
+  <h2>1.3.0</h2>
+
+  <h3>Sign-in retries for Azure SQL</h3>
+  <p>
+    A serverless Azure SQL database that has gone to sleep rejects the first sign-in with error
+    40613 while it wakes up, which takes under a minute. The app now retries on its own, up to three
+    times ten seconds apart, and shows which attempt it is on. Stop cancels the wait. Before, you
+    had to press Connect again until the database answered.
+  </p>
+
+  <h3>Include Plan button</h3>
+  <p>
+    The toolbar has a button for <em>Include Actual Execution Plan</em>. It stays highlighted while
+    the option is on, and follows the menu item and its shortcut.
+  </p>
+
+  <h3>Fixes</h3>
+  <ul>
+    <li>Pressing Stop while the app reconnects no longer lets the cancelled statement run after the reconnect succeeds.</li>
+    <li>Long progress messages in the connection window wrap onto their own line instead of being cut off.</li>
+  </ul>
+
   <h2>1.2.0</h2>
 
   <h3>Azure SQL redirects</h3>
