@@ -259,7 +259,7 @@ CREATE OR ALTER PROCEDURE dbo.uspGetOrders @CustomerID INT AS BEGIN SELECT * FRO
 
 <section class="section" id="screenshots">
   <h2>A closer look</h2>
-  <p class="lede">Four corners of the app: connecting, browsing, documenting and making it your own.</p>
+  <p class="lede">Five corners of the app: connecting, browsing, documenting, making it your own and reading a query plan.</p>
   <div class="gallery">
 
     <figure>
@@ -300,6 +300,16 @@ CREATE OR ALTER PROCEDURE dbo.uspGetOrders @CustomerID INT AS BEGIN SELECT * FRO
         </picture>
       </a>
       <figcaption>Themes you can adjust token by token, in light and dark mode alike.</figcaption>
+    </figure>
+
+    <figure class="wide">
+      <a class="zoom" href="assets/11_ExecutionPlan_Light_full.webp">
+        <picture>
+          <source srcset="assets/11_ExecutionPlan_Light.webp" type="image/webp">
+          <img src="assets/11_ExecutionPlan_Light.jpg" alt="Execution plan of a four-table join drawn as a diagram: hash match and index scan operators connected by arrows, each with its relative cost" width="1400" height="875" loading="lazy" decoding="async">
+        </picture>
+      </a>
+      <figcaption>The actual execution plan as a diagram, with the cost of each operator — next to Plan Tree and Top Operations views.</figcaption>
     </figure>
 
   </div>

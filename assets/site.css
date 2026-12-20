@@ -356,6 +356,12 @@ header .site-nav a:hover {
   margin: 0;
 }
 
+/* Zrzut na całą szerokość siatki — przy nieparzystej liczbie zrzutów nie
+   zostaje samotny kafel w ostatnim wierszu. */
+.gallery figure.wide {
+  grid-column: 1 / -1;
+}
+
 .gallery img {
   display: block;
   width: 100%;

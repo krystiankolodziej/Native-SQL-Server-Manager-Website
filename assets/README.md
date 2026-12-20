@@ -3,7 +3,9 @@
 ## Zrzuty ekranu
 
 Źródłem są zrzuty generowane w trybie UITestMode w repozytorium aplikacji:
-`Native-SQLite-Manager/fastlane/screenshots/sqlserver/en-US/` (2880×1800 PNG). **Pełnowymiarowe PNG
+`Native-SQLite-Manager/fastlane/screenshots/sqlserver/en-US/` (2880×1800 PNG). Uwaga: fastlane trzyma
+tylko 10 zrzutów wybranych do App Store. `04_DatabaseProperties_Light` do nich nie należy — trzeba
+go wygenerować osobno: `Scripts/make-screenshots.sh --product sqlserver --appearance light --out <katalog>`. **Pełnowymiarowe PNG
 nie są trzymane w tym repozytorium** — zostają w fastlane, żeby nie ciągnąć po megabajcie na zrzut.
 
 Każdy zrzut występuje w trzech wariantach:
@@ -15,7 +17,8 @@ Każdy zrzut występuje w trzech wariantach:
 | `<nazwa>_full.webp` | **powiększenie po kliknięciu** | pełne 2880×1800 |
 
 Używane pliki: `21_Main_Dark` (hero), `01_Main_Light`, `02_ConnectSQLAuthentication_Light`,
-`04_DatabaseProperties_Light`, `07_PreferencesFontsAndColors_Light`.
+`04_DatabaseProperties_Light`, `07_PreferencesFontsAndColors_Light`, `11_ExecutionPlan_Light`
+(na całą szerokość galerii, klasa `wide`).
 
 Odtworzenie wszystkich trzech wariantów ze źródła (wymaga `brew install webp`):
 
